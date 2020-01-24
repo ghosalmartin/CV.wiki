@@ -9,8 +9,8 @@ Software Developer
 martin_ghosal@hotmail.co.uk
 
 ## Highlights
-Working on an application that is Skys front door to customers
-Working on BBC iPlayer
+* Working on an application that is Skys front door to customers
+* Working on BBC iPlayer
 
 ## Experience
 
