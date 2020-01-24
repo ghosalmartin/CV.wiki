@@ -1,7 +1,11 @@
 Martin Ghosal
+
 Leeds, United Kingdom
+
 Software Developer
+
 07936660717
+
 martin_ghosal@hotmail.co.uk
 
 ## Highlights
