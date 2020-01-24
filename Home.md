@@ -17,6 +17,7 @@ During my time at the Hermes I worked on the Hermes App. I spent the time workin
 features, writing tests and releasing. I worked on such features as adding a Video
 message to accompany a delivery and helped write a native Make a Payment journey.
 I also delivered backend APIs for the team to consume for a My Places feature.
+
 Technical Skills​ : Java, Kotlin, Spring Boot, Retrofit, AWS
 
 **Senior Android Engineer at BBC (Contract)**
@@ -28,6 +29,7 @@ I worked on a Live squad which was to deliver a home screen take over, helping d
 within tight deadlines
 Spare time was used to refactor some of the old codebase from Java to Kotlin and to
 help iOS catch up with any of their backlog.
+
 Technical Skills​ : Java, Kotlin, Retrofit
 
 **Chapter Lead at Sky**
@@ -59,8 +61,8 @@ development, NodeJS servers and GraphQL work.Day to day work revolves around sta
 unit tests, writing espresso tests, attending planning meetings and retros. We use Agile
 Scrum for all intensive purposes but currently it has been tweaked to accommodate a
 growing team.
+
 Technical Skills​ : Java, Kotlin, Ruby, RxJava, Retrofit, Espresso, GraphQL
-https://play.google.com/store/apps/details?id=com.bskyb.skyservice&hl=en_GB
 
 **Demonstrator at University of Bradford**
 09/2014 - 12/2014
@@ -68,13 +70,15 @@ While I was at University in my third year I worked as a demonstrator in the fir
 labs. Helping the first year students when they needed a hand during the lab exercises.
 This allowed me to build a solid foundation in terms of being able to explain myself well
 as I was usually explaining foreign concepts.
-- Software Development Placement at IBM
+
+**Software Development Placement at IBM**
 07/2013 - 08/2014
 During my placement year at IBM, I worked as part of the Documentation Build team.
 They built IBM's massive documentation for projects such as CICS Transaction Server.
 During my time there I worked mainly in build scripts that were Ant but also wrote a Ant
 wrapper in Java for the accessibility tool they use allowing them to use it part of their
 build process.
+
 Technical Skills​ : Ant, Java
 
 -------------------------------------------
