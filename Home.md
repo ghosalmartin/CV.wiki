@@ -17,6 +17,7 @@ martin_ghosal@hotmail.co.uk
 
 **Senior Android Engineer at Hermes (Contract)**
 08/2019 - Present
+
 During my time at the Hermes I worked on the Hermes App. I spent the time working on
 features, writing tests and releasing. I worked on such features as adding a Video
 message to accompany a delivery and helped write a native Make a Payment journey.
@@ -26,6 +27,7 @@ Technical Skills​ : Java, Kotlin, Spring Boot, Retrofit, AWS
 
 **Senior Android Engineer at BBC (Contract)**
 02/2019 - 08/2019
+
 During my time at the BBC I worked on the iPlayer App. As part of the Apollo we were
 responsible for a transition to an analytics framework called ATI. I helped architect,
 implement and test the transition.
@@ -38,9 +40,11 @@ Technical Skills​ : Java, Kotlin, Retrofit
 
 **Chapter Lead at Sky**
 07/2015 - 02/2019
+
 During my time at Sky I worked on My Sky App. An application that allows the user to
 check their bills, diagnose problems with their TV, Broadband or Mobile account. I
 worked on much of the application from its inception.
+
 I worked on several features from the general navigation of the application, to its Login,
 Sign Up and Award winning Loyalty Programme. For that I used RxJava to pass data
 back and forth and Retrofit to make network requests. The MVP architecture was used
@@ -48,18 +52,21 @@ for all these features with Repositories to abstract away the source of the
 data(network/disk). With that the features had to be tested and they were by stubbing
 out the View using Mockito and asserting with JUnit.
 The application was written with Kotlin throughout.
+
 For features such as viewing your packages, Ruby backends were built to pull the data
 from different sources such as GraphQL backend and Content Management Systems.
 After a feature is completed it is tested, merged to develop then released to master
 when completed. We would then run a Jenkins job that would deploy it to the Play Store
 to ensure a quick pipeline with no build configuration mistakes.
 Day to day Git is used as the source control management tool.
+
 At times we need to integrate with other parts of the business if they have already built
 web pages ready to consume so we use the Android WebView and JavaScript hooks to
 ensure a seamless transition from the App world to the Web world.
 I also built features to allow users to purchase Sky Mobile Data, Roll data over and
 change their Mix which involved setting up more Ruby endpoints for the application to
 consume.
+
 I also have an understanding of JavaScript and have used it in places for Web
 development, NodeJS servers and GraphQL work.Day to day work revolves around stand ups, delivering features, code reviews, writing
 unit tests, writing espresso tests, attending planning meetings and retros. We use Agile
