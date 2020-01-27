@@ -34,3 +34,6 @@ https://github.com/ghosalmartin/Room-with-Migrations
 **Technologies used:**
 * Java
 * Room
+* Retrofit
+* Lombok
+* RxJava
