@@ -1,3 +1,5 @@
+Below are all the tech tests I have completed during my career, all should follow some appropriate pattern like MVP or MVVM and be fully unit tested.
+
 # Github Search Api
 
 https://github.com/ghosalmartin/tech_task
