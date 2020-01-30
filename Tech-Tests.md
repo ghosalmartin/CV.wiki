@@ -39,3 +39,9 @@ https://github.com/ghosalmartin/Room-with-Migrations
 * Retrofit
 * Lombok
 * RxJava
+
+# Logger
+
+https://github.com/ghosalmartin/logger
+
+Super simple implementation of a logger
