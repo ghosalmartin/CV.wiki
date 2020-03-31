@@ -15,7 +15,7 @@ martin_ghosal@hotmail.co.uk
 ## Experience
 
 **Senior Android Engineer at Hermes (Contract)**
-08/2019 - Present
+08/2019 - 02/2020
 
 During my time at the Hermes I worked on the Hermes App. I spent the time working on
 features, writing tests and releasing. I worked on such features as adding a Video
