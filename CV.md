@@ -15,7 +15,7 @@ martin_ghosal@hotmail.co.uk
 ## Experience
 
 **Senior Android Engineer at SKOOT (Contract)**
-02/2020 - 05/2020
+02/2020 - Now
 During my time at SKOOT, we had build a working version of the application in 2 weeks, integrating third party sdks such as MapBox, JudoPay. After the initial period we settled down into writing features such as the Rider/Driver journey, adding different payment methods and the like.
 
 During this time as well I also dabbled in SwiftUI delivering adding payment methods natively for both Android and iOS.
