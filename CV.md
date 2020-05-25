@@ -12,10 +12,14 @@ martin_ghosal@hotmail.co.uk
 * Working on an application that is Skys front door to customers
 * Working on BBC iPlayer
 
-## Experience
+**Senior Android Engineer at Future Platforms (Contract)**
+05/2020 - 06/2020
+
+During my time at Future Platforms I created native android views to be used by a React native side and integrated payments SDKs.
+
 
 **Senior Android Engineer at SKOOT (Contract)**
-02/2020 - 
+02/2020 - 06/2020
 
 During my time at SKOOT, we had build a working version of the application in 2 weeks, integrating third party sdks such as MapBox, JudoPay. After the initial period we settled down into writing features such as the Rider/Driver journey, adding different payment methods and the like.
 
