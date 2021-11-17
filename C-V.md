@@ -12,6 +12,18 @@ martin_ghosal@hotmail.co.uk
 * Working on an application that is Skys front door to customers
 * Working on BBC iPlayer
 
+**Senior Android Engineer at Sky**
+
+During my second stint at Sky. I worked to lead the team in terms of training Juniors, creating proof of concepts and dealing with standard day to day development activities. This includes developing features, working with Test and getting it into production. While doing this, refactoring the codebase, working with external dependencies to ensure we can integrate well with them. 
+
+Most of this work was around our bespoke SDK known as Namespace that allowed us to data drive effectively the entire application. It would allow us to make changes without requiring releases to either respective stores. This also allowed us to encapsulate all the business logic in data.
+
+On top of this work there was architecting and collaborating with my iOS counterparts for new features as we needed alignment between the Android/iOS clients. 
+
+Technical Skills: Kotlin, Retrofit, Gson, Jackson, Moshi, GCP, Node, RxJava, 
+Jetpack Compose, Coroutines, GraphQL
+
+
 **Senior Android Engineer at SKOOT (Contract)**
 
 During my time at SKOOT, we had build a working version of the application in 2 weeks, integrating third party sdks such as MapBox, JudoPay. After the initial period we settled down into writing features such as the Rider/Driver journey, adding different payment methods and the like.
