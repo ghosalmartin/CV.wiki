@@ -1,4 +1,13 @@
-Below are all the tech tests I have completed during my career, all should follow some appropriate pattern like MVP or MVVM and be fully unit tested.
+Below are all the tech tests I have completed during my career, all should follow some appropriate pattern like MVP or MVVM. Some have unit tests, some do not, but all should be structured in a way so the code is easily testable.
+
+# Beers API
+
+https://github.com/ghosalmartin/UsersAndBeers
+
+**Technologies used:**
+* Retrofit 
+* Coroutines 
+* Compose
 
 # Github Search Api
 
