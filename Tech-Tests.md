@@ -1,6 +1,6 @@
 Below are all the tech tests I have completed during my career, all should follow some appropriate pattern like MVP or MVVM. Some have unit tests, some do not, but all should be structured in a way so the code is easily testable.
 
-# Beers API
+# Beers/Users API (User/Beers branch)
 
 https://github.com/ghosalmartin/UsersAndBeers
 
